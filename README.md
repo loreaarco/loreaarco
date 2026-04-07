@@ -95,8 +95,6 @@
 
 ---
 
-## 📂 Proyectos destacados
-
 ## 📂 Proyectos destacados  
 
 ### 📚 Tintero  
