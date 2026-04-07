@@ -1,8 +1,7 @@
 # 👋 Hola, soy Lorea Arco
 
-🎓 Estudiante de Desarrollo de Aplicaciones Web (DAW)  
+💻 Desarrolladora de Aplicaciones Web (DAW) con experiencia en prácticas reales  
 🤖 Interesada en Inteligencia Artificial, Big Data y desarrollo web  
-💻 Desarrolladora Web en formación con experiencia en prácticas reales  
 📍 Portugalete (Vizcaya), España  
 
 ---
